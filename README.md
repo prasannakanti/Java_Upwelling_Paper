@@ -5,7 +5,7 @@
 ## Creators
 ### Prasanna Kanti Ghoshal (P. K. Ghoshal) and Dr Apurva Padamnabh Joshi (A. P. Joshi)
 
-This repository contains scripts used to analyze the temporal variability of air-sea CO₂ fluxes in the Java Sea and their relationship with large-scale climate modes such as ENSO and the Indian Ocean Dipole (IOD).
+This repository contains scripts used to analyze the variability of surface pCO2 and air-sea CO2 fluxes in the Java upwelling region.
 
 ## Contents
 
